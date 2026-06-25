@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Primary Meta Tags -->
+  <title>Chennai Corporation Hospital List & UPHC Directory | hospital.livechennai.com</title>
+  <meta name="description"
+    content="Search and locate active Greater Chennai Corporation (GCC) hospitals, Urban Primary Health Centres (UPHC), maternity homes, and government peripheral clinics. Find contact numbers, zone, ward, and operational hours.">
+  <meta name="keywords"
+    content="chennai corporation hospital list, gcc hospital near me, urban primary health centre chennai, chennai corporation clinic list, chennai corporation maternity hospital, government peripheral hospital chennai, hospital.livechennai.com, gcc clinics list, ward health post chennai, public health centre chennai">
+  <meta name="author" content="hospital.livechennai.com">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hospital.livechennai.com/index.html">
+  <meta property="og:title" content="Chennai Corporation Hospital List & UPHC Directory | hospital.livechennai.com">
+  <meta property="og:description"
+    content="Search and locate active Greater Chennai Corporation (GCC) hospitals, Urban Primary Health Centres (UPHC), maternity homes, and government peripheral clinics. Find contact numbers, zone, ward, and operational hours.">
+  <meta property="og:image" content="https://hospital.livechennai.com/hospital_hero_banner.png">
+
+  <!-- Twitter Meta Tags -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://hospital.livechennai.com/index.html">
+  <meta property="twitter:title"
+    content="Chennai Corporation Hospital List & UPHC Directory | hospital.livechennai.com">
+  <meta property="twitter:description"
+    content="Search and locate active Greater Chennai Corporation (GCC) hospitals, Urban Primary Health Centres (UPHC), maternity homes, and government peripheral clinics. Find contact numbers, zone, ward, and operational hours.">
+  <meta property="twitter:image" content="https://hospital.livechennai.com/hospital_hero_banner.png">
+
+  <link rel="canonical" href="https://hospital.livechennai.com/index.html">
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Feather Icons CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+  <!-- Structured Data JSON-LD for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebSite",
+    "name": "hospital.livechennai.com - Chennai Corporation Hospital Directory",
+    "url": "https://hospital.livechennai.com/index.html",
+    "description": "Comprehensive registry of active municipal health posts, UPHCs, maternity homes, and government hospitals in Chennai.",
+    "about": {
+      "@type": "MedicalOrganization",
+      "name": "Greater Chennai Corporation Public Health",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Chennai",
+        "addressRegion": "Tamil Nadu",
+        "addressCountry": "IN"
+      }
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header>
+    <div class="logo">
+      <a href="index.html"
+        style="display: flex; align-items: center; color: var(--primary-red); text-decoration: none;">
+        <i data-feather="activity"></i>
+      </a>
+      <span>hospital.livechennai.com</span>
+    </div>
+
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link active" style="color: var(--primary-red);">Home</a>
+      <select class="nav-select"
+        onchange="location.href = this.value ? this.value.toLowerCase().replace(/ \/ /g, '-').replace(/ /g, '-') + '.html' : 'directory.html'">
+        <option value="">Departments</option>
+        <option value="Cardiology">Cardiology</option>
+        <option value="Dentistry">Dentistry</option>
+        <option value="Dermatology">Dermatology</option>
+        <option value="ENT">ENT</option>
+        <option value="Ophthalmology">Ophthalmology</option>
+        <option value="Neurology">Neurology</option>
+        <option value="Neurosurgery">Neurosurgery</option>
+        <option value="Orthopedics">Orthopedics</option>
+        <option value="Pediatrics">Pediatrics</option>
+        <option value="Gynecology">Gynecology</option>
+        <option value="Urology">Urology</option>
+        <option value="Nephrology">Nephrology</option>
+        <option value="Gastroenterology">Gastroenterology</option>
+        <option value="Pulmonology">Pulmonology</option>
+        <option value="Oncology">Oncology</option>
+        <option value="Psychiatry">Psychiatry</option>
+        <option value="Physiotherapy">Physiotherapy</option>
+        <option value="Radiology">Radiology</option>
+        <option value="Emergency Care">Emergency Care</option>
+        <option value="ICU / Critical Care">ICU / Critical Care</option>
+      </select>
+      <a href="emergency.html" class="nav-link">Emergency Helpline</a>
+      <a href="about.html" class="nav-link">About Us</a>
+    </nav>
+
+    <div class="nav-actions" style="display: flex; gap: 0.5rem; align-items: center;">
+      <button class="btn-emergency" id="emergencySosBtn" onclick="window.location.href='emergency.html'">
+        <i data-feather="phone-call"></i>
+        <span>EMERGENCY SOS</span>
+      </button>
+      <button class="menu-toggle" id="menuToggleBtn"
+        onclick="document.querySelector('.nav-menu').classList.toggle('active')"
+        style="display: none; background: none; border: 1px solid var(--border-light); padding: 0.5rem; border-radius: var(--radius-sm); cursor: pointer; color: var(--text-primary); align-items: center; justify-content: center; width: 36px; height: 36px;">
+        <i data-feather="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Banner Image Segment -->
+  <section class="hero-banner-container">
+    <img src="hospital_hero_banner.png" alt="Chennai Hospital Directory" class="hero-banner-img">
+    <div class="hero-banner-overlay">
+      <h1>Chennai Hospital Directory</h1>
+      <p>Search active clinics, municipal health posts, maternity homes, and government peripheral hospitals across the
+        zones and wards of Chennai Corporation.</p>
+    </div>
+  </section>
+
+  <!-- Main Dashboard Container -->
+  <main class="dashboard-container">
+
+    <!-- Section Header Title -->
+    <h2 class="section-title">Healthcare Services</h2>
+
+    <!-- Navigation Submodules Hub (Beautiful Cards Grid) -->
+    <section class="services-grid"
+      style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; margin-bottom: 2.5rem;">
+
+      <!-- Submodule 1: Search & Filter Card -->
+      <div class="content-card"
+        style="background: var(--bg-card); border: 1px solid var(--border-light); border-top: 5px solid var(--primary-red); border-radius: var(--radius-sm); padding: 2.25rem; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-sm); transition: all 0.3s ease; cursor: pointer;"
+        onclick="window.location.href='directory.html'"
+        onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='var(--shadow-hover)';"
+        onmouseout="this.style.transform='none'; this.style.boxShadow='var(--shadow-sm)';">
+        <div>
+          <div
+            style="background: rgba(185, 28, 28, 0.06); width: 50px; height: 50px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+            <i data-feather="search" style="stroke: var(--primary-red); width: 24px; height: 24px;"></i>
+          </div>
+          <h3
+            style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.5rem; font-weight: 700;">
+            Medical Center Finder</h3>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.5rem;">
+            Explore the complete directory of GCC public medical facilities. Filter dynamically by Zone and Ward, search
+            specific specialties, or lookup consulting rosters.
+          </p>
+        </div>
+        <a href="directory.html" class="btn-card-details"
+          style="justify-content: center; text-decoration: none; font-weight: 700; width: 100%;">
+          Launch Search Directory <i data-feather="arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- Submodule 2: Emergency SOS Card -->
+      <div class="content-card"
+        style="background: var(--bg-card); border: 1px solid var(--border-light); border-top: 5px solid var(--primary-red); border-radius: var(--radius-sm); padding: 2.25rem; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-sm); transition: all 0.3s ease; cursor: pointer;"
+        onclick="window.location.href='emergency.html'"
+        onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='var(--shadow-hover)';"
+        onmouseout="this.style.transform='none'; this.style.boxShadow='var(--shadow-sm)';">
+        <div>
+          <div
+            style="background: rgba(185, 28, 28, 0.06); width: 50px; height: 50px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+            <i data-feather="phone-call"
+              style="stroke: var(--primary-red); width: 24px; height: 24px; animation: flash 1s infinite alternate;"></i>
+          </div>
+          <h3
+            style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--primary-red); margin-bottom: 0.5rem; font-weight: 700;">
+            Emergency SOS Desk</h3>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.5rem;">
+            Access direct emergency hotlines including the Govt. 108 Ambulance service, Police, Fire rescue, and the
+            central Greater Chennai Corporation helpline desk.
+          </p>
+        </div>
+        <a href="emergency.html" class="btn-card-details"
+          style="justify-content: center; text-decoration: none; font-weight: 700; width: 100%; background: var(--primary-red);">
+          Go to Emergency SOS <i data-feather="phone"></i>
+        </a>
+      </div>
+
+    </section> <!-- Top Medical Centers Directory Section -->
+    <!-- Medical Departments Section -->
+    <section class="content-card"
+      style="background: #ffffff; border: 1px solid var(--border-light); border-top: 5px solid var(--primary-red); border-radius: var(--radius-sm); padding: 2.5rem 2rem; box-shadow: var(--shadow-sm); margin-bottom: 2rem;">
+      <h3
+        style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--text-primary); font-weight: 700; margin-bottom: 1.5rem; border-bottom: 2px solid var(--border-light); padding-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+        <i data-feather="grid" style="stroke: var(--primary-red); width: 22px; height: 22px;"></i> Medical Departments
+      </h3>
+
+      <div class="departments-grid">
+        
+        <!-- Cardiology Department -->
+        <div class="dept-card" onclick="window.location.href='cardiology.html'"
+          tabindex="0"
+          aria-label="Cardiology department, view centers">
+          <div>
+            <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+              <i data-feather="heart" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+            </div>
+            <h4 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Cardiology</h4>
+            <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+              Comprehensive cardiac care, including heart diagnostics, bypass surgeries, angiography, and specialized clinics.
+            </p>
+          </div>
+          <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+            View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+          </span>
+        </div>
+
+        <!-- Dentistry Department -->
+        <div class="dept-card" onclick="window.location.href='dentistry.html'"
+          tabindex="0"
+          aria-label="Dentistry department, view centers">
+          <div>
+            <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+              <i data-feather="smile" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+            </div>
+            <h4 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Dentistry</h4>
+            <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+              Complete oral hygiene, dental implants, root canal treatments, orthodontics, and cosmetic dental procedures.
+            </p>
+          </div>
+          <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+            View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+          </span>
+        </div>
+
+        <!-- Ophthalmology Department -->
+        <div class="dept-card" onclick="window.location.href='ophthalmology.html'"
+          tabindex="0"
+          aria-label="Ophthalmology department, view centers">
+          <div>
+            <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+              <i data-feather="eye" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+            </div>
+            <h4 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Ophthalmology</h4>
+            <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+              Specialized eye care, vision testing, cataract surgeries, laser treatments, and pediatric ophthalmology.
+            </p>
+          </div>
+          <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+            View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+          </span>
+        </div>
+
+      </div>
+
+      <div style="text-align: center;">
+        <button class="btn-card-details" onclick="window.location.href='departments.html'"
+          style="display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; text-decoration: none; font-weight: 700; padding: 0.75rem 2rem; border-radius: var(--radius-sm); border: none; cursor: pointer; background: var(--primary-red); color: #fff; width: auto; font-family: var(--font-heading); transition: background-color 0.2s ease;"
+          onmouseover="this.style.backgroundColor='var(--primary-red-hover)'"
+          onmouseout="this.style.backgroundColor='var(--primary-red)'"
+          id="viewMoreDeptsBtn">
+          View More Departments <i data-feather="arrow-right" style="width: 16px; height: 16px;"></i>
+        </button>
+      </div>
+    </section>
+    <!-- Facility Categories Section -->
+    <section class="content-card"
+      style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 2.5rem 2rem; box-shadow: var(--shadow-sm); margin-bottom: 2rem;">
+      <h3
+        style="font-family: var(--font-heading); font-size: 1.3rem; color: var(--text-primary); font-weight: 700; margin-bottom: 1.5rem; border-bottom: 2px solid var(--border-light); padding-bottom: 0.5rem;">
+        Registered Facilities
+      </h3>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem;">
+
+        <div style="display: flex; gap: 0.85rem; align-items: flex-start;">
+          <div style="color: var(--primary-red); margin-top: 0.15rem;"><i data-feather="check-circle"
+              style="width: 20px; height: 20px;"></i></div>
+          <div>
+            <h4
+              style="font-family: var(--font-heading); font-size: 1rem; color: var(--text-primary); margin-bottom: 0.2rem; font-weight: 700;">
+              Urban Primary Health Posts</h4>
+            <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.4;">Active municipal clinics
+              catering to primary consultations and health programs.</p>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 0.85rem; align-items: flex-start;">
+          <div style="color: var(--primary-red); margin-top: 0.15rem;"><i data-feather="check-circle"
+              style="width: 20px; height: 20px;"></i></div>
+          <div>
+            <h4
+              style="font-family: var(--font-heading); font-size: 1rem; color: var(--text-primary); margin-bottom: 0.2rem; font-weight: 700;">
+              Maternity Homes</h4>
+            <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.4;">Dedicated mother and child
+              care centers with clinical delivery facilities.</p>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 0.85rem; align-items: flex-start;">
+          <div style="color: var(--primary-red); margin-top: 0.15rem;"><i data-feather="check-circle"
+              style="width: 20px; height: 20px;"></i></div>
+          <div>
+            <h4
+              style="font-family: var(--font-heading); font-size: 1rem; color: var(--text-primary); margin-bottom: 0.2rem; font-weight: 700;">
+              Peripheral Hospitals</h4>
+            <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.4;">Larger government secondary
+              care hospitals offering multi-specialty OPDs.</p>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 0.85rem; align-items: flex-start;">
+          <div style="color: var(--primary-red); margin-top: 0.15rem;"><i data-feather="check-circle"
+              style="width: 20px; height: 20px;"></i></div>
+          <div>
+            <h4
+              style="font-family: var(--font-heading); font-size: 1rem; color: var(--text-primary); margin-bottom: 0.2rem; font-weight: 700;">
+              Private Care Partners</h4>
+            <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.4;">Affiliated specialized
+              clinics and diagnostic laboratories within GCC zones.</p>
+          </div>
+        </div>
+
+      </div>
+
+  </main>
+
+  <!-- Red Accent Sawtooth Footer -->
+  <footer id="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>About hospital.livechennai.com</h3>
+        <p>hospital.livechennai.com is an interactive web directory for public welfare, housing detailed search and
+          listing records
+          of active municipal health posts, child welfare centers, clinics, and government hospitals in Chennai
+          Corporation.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home Directory</a></li>
+          <li><a href="directory.html">Search Directory</a></li>
+          <li><a href="emergency.html">SOS Emergency Lines</a></li>
+          <li><a href="https://chennaicorporation.gov.in" target="_blank">Chennai Corporation Portal</a></li>
+          <li><a href="sitemap.xml" target="_blank">Sitemap (XML)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Follow Us</h3>
+        <p style="margin-bottom: 1.25rem;">Stay updated with GCC public health directories and announcements.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-circle"><i data-feather="facebook"></i></a>
+          <a href="#" class="social-circle"><i data-feather="twitter"></i></a>
+          <a href="#" class="social-circle"><i data-feather="youtube"></i></a>
+          <a href="#" class="social-circle"><i data-feather="instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 | Powered by JB Soft System</p>
+    </div>
+  </footer>
+
+  <!-- Load Hospital Data -->
+  <script src="data.js"></script>
+  <!-- Load App Utilities -->
+  <script src="app.js"></script>
+  <!-- Load AI Chatbot Assistant -->
+  <script src="chatbot.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      feather.replace();
+    });
+  </script>
+</body>
+
+</html>

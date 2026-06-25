@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Primary Meta Tags -->
+  <title>Clinic & Duty Doctor Schedule | Chennai Corporation Health Registry</title>
+  <meta name="description" content="View duty doctor schedules, consultation hours, emergency desk contact numbers, address, and live map directions for Chennai Corporation medical clinics.">
+  <meta name="keywords" content="corporation doctor duty roster, chennai clinic consulting hours, government doctor contact number, hospital map directions chennai, public clinic timings">
+  <meta name="author" content="hospital.livechennai.com">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hospital.livechennai.com/details.html">
+  <meta property="og:title" content="Clinic & Duty Doctor Schedule | Chennai Corporation Health Registry">
+  <meta property="og:description" content="View duty doctor schedules, consultation hours, emergency desk contact numbers, address, and live map directions for Chennai Corporation medical clinics.">
+  <meta property="og:image" content="https://hospital.livechennai.com/hospital_hero_banner.png">
+
+  <!-- Twitter Meta Tags -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://hospital.livechennai.com/details.html">
+  <meta property="twitter:title" content="Clinic & Duty Doctor Schedule | Chennai Corporation Health Registry">
+  <meta property="twitter:description" content="View duty doctor schedules, consultation hours, emergency desk contact numbers, address, and live map directions for Chennai Corporation medical clinics.">
+  <meta property="twitter:image" content="https://hospital.livechennai.com/hospital_hero_banner.png">
+
+  <link rel="canonical" href="https://hospital.livechennai.com/details.html">
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Feather Icons CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+
+</head>
+
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header>
+    <div class="logo">
+      <a href="index.html" style="display: flex; align-items: center; color: var(--primary-red); text-decoration: none;">
+        <i data-feather="activity"></i>
+      </a>
+      <span>hospital.livechennai.com</span>
+    </div>
+
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <select class="nav-select" onchange="location.href = this.value ? this.value.toLowerCase().replace(/ \/ /g, '-').replace(/ /g, '-') + '.html' : 'directory.html'">
+        <option value="">Departments</option>
+        <option value="Cardiology">Cardiology</option>
+        <option value="Dentistry">Dentistry</option>
+        <option value="Dermatology">Dermatology</option>
+        <option value="ENT">ENT</option>
+        <option value="Ophthalmology">Ophthalmology</option>
+        <option value="Neurology">Neurology</option>
+        <option value="Neurosurgery">Neurosurgery</option>
+        <option value="Orthopedics">Orthopedics</option>
+        <option value="Pediatrics">Pediatrics</option>
+        <option value="Gynecology">Gynecology</option>
+        <option value="Urology">Urology</option>
+        <option value="Nephrology">Nephrology</option>
+        <option value="Gastroenterology">Gastroenterology</option>
+        <option value="Pulmonology">Pulmonology</option>
+        <option value="Oncology">Oncology</option>
+        <option value="Psychiatry">Psychiatry</option>
+        <option value="Physiotherapy">Physiotherapy</option>
+        <option value="Radiology">Radiology</option>
+        <option value="Emergency Care">Emergency Care</option>
+        <option value="ICU / Critical Care">ICU / Critical Care</option>
+      </select>
+      <a href="emergency.html" class="nav-link">Emergency Helpline</a>
+      <a href="about.html" class="nav-link">About Us</a>
+    </nav>
+
+    <div class="nav-actions" style="display: flex; gap: 0.5rem; align-items: center;">
+      <button class="btn-emergency" id="emergencySosBtn" onclick="window.location.href='emergency.html'">
+        <i data-feather="phone-call"></i>
+        <span>EMERGENCY SOS</span>
+      </button>
+      <button class="menu-toggle" id="menuToggleBtn" onclick="document.querySelector('.nav-menu').classList.toggle('active')" style="display: none; background: none; border: 1px solid var(--border-light); padding: 0.5rem; border-radius: var(--radius-sm); cursor: pointer; color: var(--text-primary); align-items: center; justify-content: center; width: 36px; height: 36px;">
+        <i data-feather="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Smaller Header Banner Segment for Sub-Pages -->
+  <section class="hero-banner-container" style="max-height: 180px; aspect-ratio: 5 / 1;">
+    <img src="hospital_hero_banner.png" alt="Chennai Hospital Directory" class="hero-banner-img">
+    <div class="hero-banner-overlay" style="background: linear-gradient(to right, rgba(0, 0, 0, 0.85) 40%, rgba(0, 0, 0, 0.4) 100%);">
+      <h1 style="font-size: 1.8rem; margin-bottom: 0.15rem;">Clinic & Doctor Roster</h1>
+      <p style="font-size: 0.88rem; max-width: 600px;">Review contact details, consulting hours, active maps directions, and specialists scheduled on duty.</p>
+    </div>
+  </section>
+
+  <!-- Main Dashboard Container -->
+  <main class="dashboard-container" style="max-width: 1000px;">
+    
+    <!-- Detail Card Container -->
+    <div id="detailsCardContainer">
+      <div class="content-card" style="background: #ffffff; border: 1px solid var(--border-light); border-top: 6px solid var(--primary-red); border-radius: var(--radius-sm); padding: 2.25rem; box-shadow: var(--shadow-md); margin-top: 1rem;">
+        
+        <!-- Header details -->
+        <div style="border-bottom: 1px dashed var(--border-light); padding-bottom: 1.25rem; margin-bottom: 1.75rem;">
+          <div id="hospitalImageContainer" style="width: 100%; height: 500px; margin-bottom: 1.5rem; border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-sm);">
+             <!-- Image injected by JS -->
+          </div>
+          <div>
+            <h2 id="hospitalName" style="font-family: var(--font-heading); font-size: 2rem; color: var(--primary-red); margin-bottom: 0.5rem; font-weight: 800; text-transform: uppercase;">Loading Clinic...</h2>
+            <div id="hospitalArea" class="modal-subtitle" style="font-size: 0.95rem; margin-bottom: 1rem; color: var(--text-secondary); display: flex; align-items: center; gap: 0.35rem;">
+              <i data-feather="map-pin" style="color: var(--primary-red); width: 16px; height: 16px;"></i> Loading Location...
+            </div>
+            <div id="badgesContainer" class="modal-badges">
+              <!-- Badges added dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid Info -->
+        <div class="modal-grid-info" style="margin-bottom: 2rem;">
+          <div class="info-block">
+            <span class="info-block-label"><i data-feather="phone"></i> Contact Line</span>
+            <span class="info-block-value"><a href="#" id="hospitalPhone">+91 44 ...</a></span>
+          </div>
+          <div class="info-block">
+            <span class="info-block-label"><i data-feather="alert-triangle"></i> Emergency Desk</span>
+            <span class="info-block-value emergency-highlight" id="hospitalEmergency">108</span>
+          </div>
+        </div> <!-- Close .modal-grid-info -->
+
+        <!-- Address and Pincode Card -->
+        <div style="background: #f8fafc; border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 1.25rem; margin-bottom: 2rem; display: flex; flex-direction: column; gap: 0.75rem;">
+          <h4 style="font-family: var(--font-heading); font-size: 0.95rem; color: var(--text-primary); font-weight: 700; display: flex; align-items: center; gap: 0.4rem; text-transform: uppercase; letter-spacing: 0.02em;">
+            <i data-feather="map" style="color: var(--primary-red); width: 16px; height: 16px;"></i> Complete Address Details
+          </h4>
+          <p id="hospitalAddress" style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.25rem;"></p>
+          <div style="margin-top: 0.25rem; margin-bottom: 0.5rem;">
+            <a href="#" id="hospitalMaps" target="_blank" rel="noopener" style="font-family: var(--font-heading); font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; color: var(--primary-red); border: 1.5px solid var(--primary-red); padding: 0.6rem 1.25rem; border-radius: var(--radius-sm); font-size: 0.88rem; transition: all 0.2s ease; background: transparent;" onmouseover="this.style.background='var(--primary-red-glow)'" onmouseout="this.style.background='transparent'">
+              <i data-feather="external-link" style="width: 15px; height: 15px;"></i> Open in Google Maps
+            </a>
+          </div>
+          
+          <div class="action-buttons" style="display: flex; gap: 1rem; border-top: 1px dashed var(--border-light); padding-top: 1.25rem; margin-top: 0.5rem; justify-content: center; flex-direction: row !important; flex-wrap: wrap;">
+            <a href="directory.html" class="btn-card-details" style="justify-content: center; text-decoration: none; background: #e2e8f0; color: var(--text-primary); flex: none !important; width: auto !important; min-width: 160px;">
+              <i data-feather="arrow-left"></i> Back to Directory
+            </a>
+            <a href="index.html" class="btn-card-details" style="justify-content: center; text-decoration: none; flex: none !important; width: auto !important; min-width: 160px;">
+              <i data-feather="home"></i> Back to Home
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Sawtooth Footer -->
+  <footer id="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>About hospital.livechennai.com</h3>
+        <p>hospital.livechennai.com is an interactive web directory for public welfare, housing detailed search and listing records
+          of active municipal health posts, child welfare centers, clinics, and government hospitals in Chennai
+          Corporation.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home Directory</a></li>
+          <li><a href="directory.html">Search Directory</a></li>
+          <li><a href="emergency.html">SOS Emergency Lines</a></li>
+          <li><a href="https://chennaicorporation.gov.in" target="_blank">Chennai Corporation Portal</a></li>
+          <li><a href="sitemap.xml" target="_blank">Sitemap (XML)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Follow Us</h3>
+        <p style="margin-bottom: 1.25rem;">Stay updated with GCC public health directories and announcements.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-circle"><i data-feather="facebook"></i></a>
+          <a href="#" class="social-circle"><i data-feather="twitter"></i></a>
+          <a href="#" class="social-circle"><i data-feather="youtube"></i></a>
+          <a href="#" class="social-circle"><i data-feather="instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 | Powered by JB Soft System</p>
+    </div>
+  </footer>
+
+  <!-- Load Hospital Data and dynamic logic scripts -->
+  <script src="data.js"></script>
+  <script src="geolocation.js"></script>
+  <script src="app.js"></script>
+  <script src="details.js"></script>
+  <!-- Load AI Chatbot Assistant -->
+  <script src="chatbot.js"></script>
+</body>
+
+</html>

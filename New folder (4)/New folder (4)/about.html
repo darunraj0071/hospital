@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Primary Meta Tags -->
+  <title>About hospital.livechennai.com - Corporation Health Infrastructure Registry</title>
+  <meta name="description" content="Learn about hospital.livechennai.com, a public welfare initiative cataloging Greater Chennai Corporation (GCC) public health infrastructure, UPHCs, and municipal hospitals.">
+  <meta name="keywords" content="about hospital.livechennai.com, chennai public health database, gcc medical infrastructure registry, municipal clinic tracker chennai">
+  <meta name="author" content="hospital.livechennai.com">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hospital.livechennai.com/about.html">
+  <meta property="og:title" content="About hospital.livechennai.com - Corporation Health Infrastructure Registry">
+  <meta property="og:description" content="Learn about hospital.livechennai.com, a public welfare initiative cataloging Greater Chennai Corporation (GCC) public health infrastructure, UPHCs, and municipal hospitals.">
+  <meta property="og:image" content="https://hospital.livechennai.com/hospital_hero_banner.png">
+
+  <!-- Twitter Meta Tags -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://hospital.livechennai.com/about.html">
+  <meta property="twitter:title" content="About hospital.livechennai.com - Corporation Health Infrastructure Registry">
+  <meta property="twitter:description" content="Learn about hospital.livechennai.com, a public welfare initiative cataloging Greater Chennai Corporation (GCC) public health infrastructure, UPHCs, and municipal hospitals.">
+  <meta property="twitter:image" content="https://hospital.livechennai.com/hospital_hero_banner.png">
+
+  <link rel="canonical" href="https://hospital.livechennai.com/about.html">
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Feather Icons CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+
+</head>
+
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header>
+    <div class="logo">
+      <a href="index.html" style="display: flex; align-items: center; color: var(--primary-red); text-decoration: none;">
+        <i data-feather="activity"></i>
+      </a>
+      <span>hospital.livechennai.com</span>
+    </div>
+
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <select class="nav-select" onchange="location.href = this.value ? this.value.toLowerCase().replace(/ \/ /g, '-').replace(/ /g, '-') + '.html' : 'directory.html'">
+        <option value="">Departments</option>
+        <option value="Cardiology">Cardiology</option>
+        <option value="Dentistry">Dentistry</option>
+        <option value="Dermatology">Dermatology</option>
+        <option value="ENT">ENT</option>
+        <option value="Ophthalmology">Ophthalmology</option>
+        <option value="Neurology">Neurology</option>
+        <option value="Neurosurgery">Neurosurgery</option>
+        <option value="Orthopedics">Orthopedics</option>
+        <option value="Pediatrics">Pediatrics</option>
+        <option value="Gynecology">Gynecology</option>
+        <option value="Urology">Urology</option>
+        <option value="Nephrology">Nephrology</option>
+        <option value="Gastroenterology">Gastroenterology</option>
+        <option value="Pulmonology">Pulmonology</option>
+        <option value="Oncology">Oncology</option>
+        <option value="Psychiatry">Psychiatry</option>
+        <option value="Physiotherapy">Physiotherapy</option>
+        <option value="Radiology">Radiology</option>
+        <option value="Emergency Care">Emergency Care</option>
+        <option value="ICU / Critical Care">ICU / Critical Care</option>
+      </select>
+      <a href="emergency.html" class="nav-link">Emergency Helpline</a>
+      <a href="about.html" class="nav-link active" style="color: var(--primary-red);">About Us</a>
+    </nav>
+
+    <div class="nav-actions" style="display: flex; gap: 0.5rem; align-items: center;">
+      <button class="btn-emergency" id="emergencySosBtn" onclick="window.location.href='emergency.html'">
+        <i data-feather="phone-call"></i>
+        <span>EMERGENCY SOS</span>
+      </button>
+      <button class="menu-toggle" id="menuToggleBtn" onclick="document.querySelector('.nav-menu').classList.toggle('active')" style="display: none; background: none; border: 1px solid var(--border-light); padding: 0.5rem; border-radius: var(--radius-sm); cursor: pointer; color: var(--text-primary); align-items: center; justify-content: center; width: 36px; height: 36px;">
+        <i data-feather="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Smaller Header Banner Segment -->
+  <section class="hero-banner-container" style="max-height: 180px; aspect-ratio: 5 / 1;">
+    <img src="hospital_hero_banner.png" alt="Chennai Hospital Directory" class="hero-banner-img">
+    <div class="hero-banner-overlay" style="background: linear-gradient(to right, rgba(0, 0, 0, 0.85) 40%, rgba(0, 0, 0, 0.4) 100%);">
+      <h1 style="font-size: 1.8rem; margin-bottom: 0.15rem;">About Hospital</h1>
+      <p style="font-size: 0.88rem; max-width: 600px;">Learn more about our mission, registered municipal health infrastructure, and service portals.</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="dashboard-container" style="max-width: 800px;">
+    
+    <div class="content-card" style="background: #ffffff; border: 1px solid var(--border-light); border-top: 6px solid var(--primary-red); border-radius: var(--radius-sm); padding: 2.5rem; box-shadow: var(--shadow-md); margin-top: 1rem; display: flex; flex-direction: column; gap: 1.75rem;">
+      
+      <div>
+        <h2 style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--primary-red); margin-bottom: 0.75rem; font-weight: 700;">Our Mission</h2>
+        <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
+          hospital.livechennai.com is a comprehensive public welfare project designed to provide an easy-to-use, interactive registry of health infrastructure across Greater Chennai Corporation (GCC) zones. Our goal is to connect residents with nearby clinics, municipal health posts (UPHCs), maternity homes, and government peripheral hospitals.
+        </p>
+      </div>
+
+      <div style="border-top: 1px dashed var(--border-light); padding-top: 1.5rem;">
+        <h2 style="font-family: var(--font-heading); font-size: 1.3rem; color: var(--text-primary); margin-bottom: 0.75rem; font-weight: 700;">Infrastructure & Data Coverage</h2>
+        <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+          Our database maps hundreds of municipal and public medical installations categorized by GCC Zones (1 to 15) and specific wards, helping users locate:
+        </p>
+        <ul style="padding-left: 1.25rem; font-size: 0.9rem; color: var(--text-secondary); display: flex; flex-direction: column; gap: 0.5rem; line-height: 1.5;">
+          <li><strong>Urban Primary Health Centres (UPHC)</strong>: Local clinics providing daily consultations, basic treatments, and family care.</li>
+          <li><strong>Maternity Homes (CWC)</strong>: Specialty units focused on prenatal, postnatal, and pediatric care.</li>
+          <li><strong>Government Peripheral & General Hospitals</strong>: Multi-specialty centers providing comprehensive emergency desks and 24/7 care.</li>
+          <li><strong>Consulting Schedules</strong>: Roster details of duty medical officers and specialists scheduled to assist patient visits.</li>
+        </ul>
+      </div>
+
+      <div style="border-top: 1px dashed var(--border-light); padding-top: 1.5rem;">
+        <h2 style="font-family: var(--font-heading); font-size: 1.3rem; color: var(--text-primary); margin-bottom: 0.75rem; font-weight: 700;">Platform Features</h2>
+        <div class="about-features-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; margin-top: 0.5rem;">
+          <div style="background: #f8fafc; border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 1rem;">
+            <h4 style="font-family: var(--font-heading); font-size: 0.95rem; color: var(--primary-red); font-weight: 700; margin-bottom: 0.25rem;">Dynamic Search</h4>
+            <p style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.4;">Instant filtering by keywords, specializations, zones, and wards.</p>
+          </div>
+          <div style="background: #f8fafc; border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 1rem;">
+            <h4 style="font-family: var(--font-heading); font-size: 0.95rem; color: var(--primary-red); font-weight: 700; margin-bottom: 0.25rem;">Roster Transparency</h4>
+            <p style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.4;">Check timetables of doctors and medical officers before visiting.</p>
+          </div>
+          <div style="background: #f8fafc; border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 1rem;">
+            <h4 style="font-family: var(--font-heading); font-size: 0.95rem; color: var(--primary-red); font-weight: 700; margin-bottom: 0.25rem;">SOS Hotlines</h4>
+            <p style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.4;">Quick-dial emergency buttons for ambulance, fire, and municipal desks.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-buttons" style="display: flex; gap: 1rem; border-top: 1px solid var(--border-light); padding-top: 1.5rem;">
+        <a href="directory.html" class="btn-card-details" style="justify-content: center; text-decoration: none; flex: 1;">
+          <i data-feather="search"></i> Launch Directory
+        </a>
+        <a href="index.html" class="btn-card-details" style="justify-content: center; text-decoration: none; background: #e2e8f0; color: var(--text-primary); flex: 1;">
+          <i data-feather="home"></i> Back to Home
+        </a>
+      </div>
+
+
+  </main>
+
+  <!-- Red Accent Sawtooth Footer -->
+  <footer id="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>About hospital.livechennai.com</h3>
+        <p>hospital.livechennai.com is an interactive web directory for public welfare, housing detailed search and listing records
+          of active municipal health posts, child welfare centers, clinics, and government hospitals in Chennai
+          Corporation.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home Directory</a></li>
+          <li><a href="directory.html">Search Directory</a></li>
+          <li><a href="emergency.html">SOS Emergency Lines</a></li>
+          <li><a href="https://chennaicorporation.gov.in" target="_blank">Chennai Corporation Portal</a></li>
+          <li><a href="sitemap.xml" target="_blank">Sitemap (XML)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Follow Us</h3>
+        <p style="margin-bottom: 1.25rem;">Stay updated with GCC public health directories and announcements.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-circle"><i data-feather="facebook"></i></a>
+          <a href="#" class="social-circle"><i data-feather="twitter"></i></a>
+          <a href="#" class="social-circle"><i data-feather="youtube"></i></a>
+          <a href="#" class="social-circle"><i data-feather="instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 | Powered by JB Soft System</p>
+    </div>
+  </footer>
+
+  <!-- Load App Utilities -->
+  <script src="app.js"></script>
+  <!-- Load AI Chatbot Assistant -->
+  <script src="chatbot.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      feather.replace();
+    });
+  </script>
+</body>
+
+</html>

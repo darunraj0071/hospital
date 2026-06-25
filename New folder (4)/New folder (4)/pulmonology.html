@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Primary Meta Tags -->
+  <title>Pulmonology Department - Chennai Hospital Directory | hospital.livechennai.com</title>
+  <meta name="description" content="Filter and search Chennai Corporation clinics, Urban Primary Health Centres (UPHC), and maternity homes by zone, ward, and specialty. View doctor consult rosters and timings.">
+  <meta name="keywords" content="search chennai corporation clinics, gcc clinic finder, chennai UPHC list zone ward, filter government hospitals chennai, medical officer consult roster chennai, child welfare center chennai list">
+  <meta name="author" content="hospital.livechennai.com">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hospital.livechennai.com/directory.html">
+  <meta property="og:title" content="Search Chennai Corporation Clinics by Zone & Ward | hospital.livechennai.com">
+  <meta property="og:description" content="Filter and search Chennai Corporation clinics, Urban Primary Health Centres (UPHC), and maternity homes by zone, ward, and specialty. View doctor consult rosters and timings.">
+  <meta property="og:image" content="https://hospital.livechennai.com/hospital_hero_banner.png">
+
+  <!-- Twitter Meta Tags -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://hospital.livechennai.com/directory.html">
+  <meta property="twitter:title" content="Search Chennai Corporation Clinics by Zone & Ward | hospital.livechennai.com">
+  <meta property="twitter:description" content="Filter and search Chennai Corporation clinics, Urban Primary Health Centres (UPHC), and maternity homes by zone, ward, and specialty. View doctor consult rosters and timings.">
+  <meta property="twitter:image" content="https://hospital.livechennai.com/hospital_hero_banner.png">
+
+  <link rel="canonical" href="https://hospital.livechennai.com/directory.html">
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Feather Icons CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+  <!-- Structured Data JSON-LD for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Search Chennai Corporation Clinics by Zone & Ward",
+    "description": "Filter and find GCC clinics, UPHCs, and maternity homes by zone, ward, and specialty in Chennai.",
+    "url": "https://hospital.livechennai.com/directory.html"
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header>
+    <div class="logo">
+      <a href="index.html" style="display: flex; align-items: center; color: var(--primary-red); text-decoration: none;">
+        <i data-feather="activity"></i>
+      </a>
+      <span>hospital.livechennai.com</span>
+    </div>
+
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <select class="nav-select" onchange="location.href = this.value ? this.value.toLowerCase().replace(/ \/ /g, '-').replace(/ /g, '-') + '.html' : 'directory.html'">
+        <option value="">Departments</option>
+        <option value="Cardiology">Cardiology</option>
+        <option value="Dentistry">Dentistry</option>
+        <option value="Dermatology">Dermatology</option>
+        <option value="ENT">ENT</option>
+        <option value="Ophthalmology">Ophthalmology</option>
+        <option value="Neurology">Neurology</option>
+        <option value="Neurosurgery">Neurosurgery</option>
+        <option value="Orthopedics">Orthopedics</option>
+        <option value="Pediatrics">Pediatrics</option>
+        <option value="Gynecology">Gynecology</option>
+        <option value="Urology">Urology</option>
+        <option value="Nephrology">Nephrology</option>
+        <option value="Gastroenterology">Gastroenterology</option>
+        <option value="Pulmonology">Pulmonology</option>
+        <option value="Oncology">Oncology</option>
+        <option value="Psychiatry">Psychiatry</option>
+        <option value="Physiotherapy">Physiotherapy</option>
+        <option value="Radiology">Radiology</option>
+        <option value="Emergency Care">Emergency Care</option>
+        <option value="ICU / Critical Care">ICU / Critical Care</option>
+      </select>
+      <a href="emergency.html" class="nav-link">Emergency Helpline</a>
+      <a href="about.html" class="nav-link">About Us</a>
+    </nav>
+
+    <div class="nav-actions" style="display: flex; gap: 0.5rem; align-items: center;">
+      <button class="btn-emergency" id="emergencySosBtn" onclick="window.location.href='emergency.html'">
+        <i data-feather="phone-call"></i>
+        <span>EMERGENCY SOS</span>
+      </button>
+      <button class="menu-toggle" id="menuToggleBtn" onclick="document.querySelector('.nav-menu').classList.toggle('active')" style="display: none; background: none; border: 1px solid var(--border-light); padding: 0.5rem; border-radius: var(--radius-sm); cursor: pointer; color: var(--text-primary); align-items: center; justify-content: center; width: 36px; height: 36px;">
+        <i data-feather="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Smaller Header Banner Segment for Sub-Pages -->
+  <section class="hero-banner-container" style="max-height: 180px; aspect-ratio: 5 / 1;">
+    <img src="hospital_hero_banner.png" alt="Chennai Hospital Directory" class="hero-banner-img">
+    <div class="hero-banner-overlay" style="background: linear-gradient(to right, rgba(0, 0, 0, 0.85) 40%, rgba(0, 0, 0, 0.4) 100%);">
+      <h1 style="font-size: 1.8rem; margin-bottom: 0.15rem;">Pulmonology Department</h1>
+      <p style="font-size: 0.88rem; max-width: 600px;">Top 10 currently operating Pulmonology hospitals and medical centers in Chennai.</p>
+    </div>
+  </section>
+
+  <!-- Main Dashboard Container -->
+  <main class="dashboard-container">
+
+    
+
+    <!-- Main Workspace Centered Content -->
+    <div class="main-content">
+
+      <!-- Hospital List Pane -->
+      <section class="hospitals-pane">
+        <div class="pane-header">
+          <h2>Active Medical Centers</h2>
+          <div class="results-count" id="resultsCount">Showing <span>0</span> hospitals</div>
+        </div>
+
+        <!-- Hospital list dynamically rendered by JS -->
+        <div id="hospitalsContainer" style="display: flex; flex-direction: column; gap: 1.25rem;"></div>
+      </section>
+
+
+  </main>
+
+  <!-- Sawtooth Footer -->
+  <footer id="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>About hospital.livechennai.com</h3>
+        <p>hospital.livechennai.com is an interactive web directory for public welfare, housing detailed search and listing records
+          of active municipal health posts, child welfare centers, clinics, and government hospitals in Chennai
+          Corporation.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home Directory</a></li>
+          <li><a href="directory.html">Search Directory</a></li>
+          <li><a href="emergency.html">SOS Emergency Lines</a></li>
+          <li><a href="https://chennaicorporation.gov.in" target="_blank">Chennai Corporation Portal</a></li>
+          <li><a href="sitemap.xml" target="_blank">Sitemap (XML)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Follow Us</h3>
+        <p style="margin-bottom: 1.25rem;">Stay updated with GCC public health directories and announcements.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-circle"><i data-feather="facebook"></i></a>
+          <a href="#" class="social-circle"><i data-feather="twitter"></i></a>
+          <a href="#" class="social-circle"><i data-feather="youtube"></i></a>
+          <a href="#" class="social-circle"><i data-feather="instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 | Powered by JB Soft System</p>
+    </div>
+  </footer>
+
+  <!-- Load Hospital Data and logic scripts -->
+  
+  <script>window.defaultDepartmentFilter = "Pulmonology";</script>
+  <script src="data.js"></script>
+  <script src="geolocation.js"></script>
+  <script src="app.js"></script>
+  <script src="directory.js"></script>
+  <!-- Load AI Chatbot Assistant -->
+  <script src="chatbot.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Primary Meta Tags -->
+  <title>Medical Specialties & Departments | Chennai Hospital Directory</title>
+  <meta name="description"
+    content="Browse the complete list of 20 medical specialties and departments available at Chennai Urban Primary Health Centres (UPHC) and government peripheral hospitals. Find contact numbers, zone, ward, and operational hours.">
+  <meta name="keywords"
+    content="chennai corporation hospital departments, medical specialties chennai, Cardiology chennai UPHC, dentistry chennai corporation, ophthalmology chennai, neurology, orthopedics, pediatric clinics chennai">
+  <meta name="author" content="hospital.livechennai.com">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hospital.livechennai.com/departments.html">
+  <meta property="og:title" content="Medical Specialties & Departments | Chennai Hospital Directory">
+  <meta property="og:description"
+    content="Browse the complete list of 20 medical specialties and departments available at Chennai Urban Primary Health Centres (UPHC) and government peripheral hospitals. Find contact numbers, zone, ward, and operational hours.">
+  <meta property="og:image" content="https://hospital.livechennai.com/hospital_hero_banner.png">
+
+  <!-- Twitter Meta Tags -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://hospital.livechennai.com/departments.html">
+  <meta property="twitter:title" content="Medical Specialties & Departments | Chennai Hospital Directory">
+  <meta property="twitter:description"
+    content="Browse the complete list of 20 medical specialties and departments available at Chennai Urban Primary Health Centres (UPHC) and government peripheral hospitals. Find contact numbers, zone, ward, and operational hours.">
+  <meta property="twitter:image" content="https://hospital.livechennai.com/hospital_hero_banner.png">
+
+  <link rel="canonical" href="https://hospital.livechennai.com/departments.html">
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Feather Icons CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+  <!-- Structured Data JSON-LD for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Medical Specialties & Departments",
+    "description": "Directory of all medical departments and specialties available in Greater Chennai Corporation hospitals and clinics.",
+    "url": "https://hospital.livechennai.com/departments.html"
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header>
+    <div class="logo">
+      <a href="index.html"
+        style="display: flex; align-items: center; color: var(--primary-red); text-decoration: none;">
+        <i data-feather="activity"></i>
+      </a>
+      <span>hospital.livechennai.com</span>
+    </div>
+
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <select class="nav-select"
+        onchange="location.href = this.value ? this.value.toLowerCase().replace(/ \/ /g, '-').replace(/ /g, '-') + '.html' : 'departments.html'">
+        <option value="">Departments</option>
+        <option value="Cardiology">Cardiology</option>
+        <option value="Dentistry">Dentistry</option>
+        <option value="Dermatology">Dermatology</option>
+        <option value="ENT">ENT</option>
+        <option value="Ophthalmology">Ophthalmology</option>
+        <option value="Neurology">Neurology</option>
+        <option value="Neurosurgery">Neurosurgery</option>
+        <option value="Orthopedics">Orthopedics</option>
+        <option value="Pediatrics">Pediatrics</option>
+        <option value="Gynecology">Gynecology</option>
+        <option value="Urology">Urology</option>
+        <option value="Nephrology">Nephrology</option>
+        <option value="Gastroenterology">Gastroenterology</option>
+        <option value="Pulmonology">Pulmonology</option>
+        <option value="Oncology">Oncology</option>
+        <option value="Psychiatry">Psychiatry</option>
+        <option value="Physiotherapy">Physiotherapy</option>
+        <option value="Radiology">Radiology</option>
+        <option value="Emergency Care">Emergency Care</option>
+        <option value="ICU / Critical Care">ICU / Critical Care</option>
+      </select>
+      <a href="emergency.html" class="nav-link">Emergency Helpline</a>
+      <a href="about.html" class="nav-link">About Us</a>
+    </nav>
+
+    <div class="nav-actions" style="display: flex; gap: 0.5rem; align-items: center;">
+      <button class="btn-emergency" id="emergencySosBtn" onclick="window.location.href='emergency.html'">
+        <i data-feather="phone-call"></i>
+        <span>EMERGENCY SOS</span>
+      </button>
+      <button class="menu-toggle" id="menuToggleBtn"
+        onclick="document.querySelector('.nav-menu').classList.toggle('active')"
+        style="display: none; background: none; border: 1px solid var(--border-light); padding: 0.5rem; border-radius: var(--radius-sm); cursor: pointer; color: var(--text-primary); align-items: center; justify-content: center; width: 36px; height: 36px;">
+        <i data-feather="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Smaller Header Banner Segment for Sub-Pages -->
+  <section class="hero-banner-container" style="max-height: 180px; aspect-ratio: 5 / 1;">
+    <img src="hospital_hero_banner.png" alt="Chennai Hospital Directory" class="hero-banner-img">
+    <div class="hero-banner-overlay"
+      style="background: linear-gradient(to right, rgba(0, 0, 0, 0.85) 40%, rgba(0, 0, 0, 0.4) 100%);">
+      <h1 style="font-size: 1.8rem; margin-bottom: 0.15rem;">Medical Departments</h1>
+      <p style="font-size: 0.88rem; max-width: 600px;">Browse clinics, municipal health posts, maternity homes, and
+        government hospitals in Chennai by clinical specialty.</p>
+    </div>
+  </section>
+
+  <!-- Main Dashboard Container -->
+  <main class="dashboard-container">
+
+    <div class="main-content">
+      <section class="content-card"
+        style="background: #ffffff; border: 1px solid var(--border-light); border-top: 5px solid var(--primary-red); border-radius: var(--radius-sm); padding: 2.5rem 2rem; box-shadow: var(--shadow-sm); margin-bottom: 2rem;">
+        
+        <h2 class="section-title" style="text-align: center; margin-bottom: 2.5rem;">All Specialties</h2>
+
+        <div class="departments-list-grid">
+
+          <!-- Cardiology -->
+          <div class="dept-card" onclick="window.location.href='cardiology.html'"
+            tabindex="0" aria-label="Cardiology department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="heart" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Cardiology</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Comprehensive heart care, diagnostics, bypass surgery, and angiography consultations.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Dentistry -->
+          <div class="dept-card" onclick="window.location.href='dentistry.html'"
+            tabindex="0" aria-label="Dentistry department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="smile" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Dentistry</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Oral care, dental scaling, root canals, and cosmetic dental treatments.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Dermatology -->
+          <div class="dept-card" onclick="window.location.href='dermatology.html'"
+            tabindex="0" aria-label="Dermatology department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="shield" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Dermatology</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Skin disease treatments, eczema, acne management, and allergen screening.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- ENT -->
+          <div class="dept-card" onclick="window.location.href='ent.html'"
+            tabindex="0" aria-label="ENT department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="volume-2" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">ENT</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Diagnosis and clinical care for Ear, Nose, and Throat health problems.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Ophthalmology -->
+          <div class="dept-card" onclick="window.location.href='ophthalmology.html'"
+            tabindex="0" aria-label="Ophthalmology department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="eye" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Ophthalmology</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Complete vision screening, cataract procedures, and ophthalmological care.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Neurology -->
+          <div class="dept-card" onclick="window.location.href='neurology.html'"
+            tabindex="0" aria-label="Neurology department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="activity" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Neurology</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Nervous system diagnostics, epilepsy care, stroke prevention and rehabilitation.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Neurosurgery -->
+          <div class="dept-card" onclick="window.location.href='neurosurgery.html'"
+            tabindex="0" aria-label="Neurosurgery department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="cpu" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Neurosurgery</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Advanced neurosurgical interventions, brain surgeries, and spinal treatments.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Orthopedics -->
+          <div class="dept-card" onclick="window.location.href='orthopedics.html'"
+            tabindex="0" aria-label="Orthopedics department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="anchor" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Orthopedics</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Bone and joint clinic, fractures, ligament repairs, and orthopedic consults.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Pediatrics -->
+          <div class="dept-card" onclick="window.location.href='pediatrics.html'"
+            tabindex="0" aria-label="Pediatrics department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="sun" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Pediatrics</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Child wellness, childhood immunizations, and pediatric OPD clinics.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Gynecology -->
+          <div class="dept-card" onclick="window.location.href='gynecology.html'"
+            tabindex="0" aria-label="Gynecology department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="user-check" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Gynecology</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Maternity homes, prenatal consultation, delivery, and post-natal care.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Urology -->
+          <div class="dept-card" onclick="window.location.href='urology.html'"
+            tabindex="0" aria-label="Urology department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="droplet" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Urology</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Urinary path screening, kidney stone removal, and specialized urologic care.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Nephrology -->
+          <div class="dept-card" onclick="window.location.href='nephrology.html'"
+            tabindex="0" aria-label="Nephrology department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="filter" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Nephrology</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Chronic kidney diseases treatment, dialysis centers, and renal medical care.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Gastroenterology -->
+          <div class="dept-card" onclick="window.location.href='gastroenterology.html'"
+            tabindex="0" aria-label="Gastroenterology department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="compass" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Gastroenterology</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Digestive tract, stomach, intestine, and liver disorder management and diagnostics.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Pulmonology -->
+          <div class="dept-card" onclick="window.location.href='pulmonology.html'"
+            tabindex="0" aria-label="Pulmonology department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="wind" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Pulmonology</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Asthma diagnostics, respiratory infections, COPD, and tuberculosis clinics.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Oncology -->
+          <div class="dept-card" onclick="window.location.href='oncology.html'"
+            tabindex="0" aria-label="Oncology department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="target" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Oncology</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Cancer screening programs, tumor consultations, chemotherapy and referral networks.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Psychiatry -->
+          <div class="dept-card" onclick="window.location.href='psychiatry.html'"
+            tabindex="0" aria-label="Psychiatry department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="help-circle" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Psychiatry</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Mental health, stress counseling, mood disorders and wellness consultations.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Physiotherapy -->
+          <div class="dept-card" onclick="window.location.href='physiotherapy.html'"
+            tabindex="0" aria-label="Physiotherapy department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="zap" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Physiotherapy</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Physical therapy, pain recovery, stroke and joint rehabilitation support.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Radiology -->
+          <div class="dept-card" onclick="window.location.href='radiology.html'"
+            tabindex="0" aria-label="Radiology department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="grid" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Radiology</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Diagnostics scans, X-Rays, ultrasounds, and CT referrals.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- Emergency Care -->
+          <div class="dept-card" onclick="window.location.href='emergency-care.html'"
+            tabindex="0" aria-label="Emergency Care department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="alert-triangle" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">Emergency Care</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                24/7 immediate trauma care, urgent medical response, and acute ambulance services.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+          <!-- ICU / Critical Care -->
+          <div class="dept-card" onclick="window.location.href='icu-critical-care.html'"
+            tabindex="0" aria-label="ICU / Critical Care department">
+            <div>
+              <div style="background: rgba(185, 28, 28, 0.06); width: 45px; height: 45px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border: 1px solid rgba(185, 28, 28, 0.15);">
+                <i data-feather="plus-square" style="stroke: var(--primary-red); width: 20px; height: 20px;"></i>
+              </div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.15rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.5rem;">ICU / Critical Care</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
+                Intensive clinical monitoring, ventilator support, and vital organ monitoring.
+              </p>
+            </div>
+            <span style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem;">
+              View Centers <i data-feather="chevron-right" style="width: 14px; height: 14px;"></i>
+            </span>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Red Accent Footer -->
+  <footer id="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>About hospital.livechennai.com</h3>
+        <p>hospital.livechennai.com is an interactive web directory for public welfare, housing detailed search and
+          listing records
+          of active municipal health posts, child welfare centers, clinics, and government hospitals in Chennai
+          Corporation.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home Directory</a></li>
+          <li><a href="directory.html">Search Directory</a></li>
+          <li><a href="emergency.html">SOS Emergency Lines</a></li>
+          <li><a href="https://chennaicorporation.gov.in" target="_blank">Chennai Corporation Portal</a></li>
+          <li><a href="sitemap.xml" target="_blank">Sitemap (XML)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Follow Us</h3>
+        <p style="margin-bottom: 1.25rem;">Stay updated with GCC public health directories and announcements.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-circle"><i data-feather="facebook"></i></a>
+          <a href="#" class="social-circle"><i data-feather="twitter"></i></a>
+          <a href="#" class="social-circle"><i data-feather="youtube"></i></a>
+          <a href="#" class="social-circle"><i data-feather="instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 | Powered by JB Soft System</p>
+    </div>
+  </footer>
+
+  <!-- Load Hospital Data -->
+  <script src="data.js"></script>
+  <!-- Load App Utilities -->
+  <script src="app.js"></script>
+  <!-- Load AI Chatbot Assistant -->
+  <script src="chatbot.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      feather.replace();
+    });
+  </script>
+</body>
+
+</html>
